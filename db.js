@@ -21,4 +21,5 @@ async function getCustomers() {
     }
 }
 
-module.exports = { getCustomers };
+module.exports = { getCustomers, config };
+
